@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUV Score | Análise de Narrativa e Receita Previsível em 60 Minutos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Cores Dark Mode e Tech */
+        :root {
+            --color-bg-dark: #1a1a2e; /* Fundo principal */
+            --color-primary: #6a0dad; /* Roxo Profundo - Tech/Foco */
+            --color-highlight: #ffeb3b; /* Amarelo Neon - Destaque/CTA */
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-bg-dark); 
+            color: #e0e0e0; /* Texto claro */
+        }
+        .hero-cta-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(255, 235, 59, 0.4); /* Sombra do Amarelo Neon */
+        }
+        .hero-cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(255, 235, 59, 0.7);
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: var(--color-primary); 
+            margin-top: 8px;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar (Sticky for better navigation) -->
+    <header class="sticky top-0 z-50 bg-gray-900 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <!-- Ícone Roxo -->
+                <svg class="w-8 h-8 text-[var(--color-primary)]" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <h1 class="text-2xl font-extrabold text-white">PUV Score</h1>
+            </div>
+            <a href="https://forms.gle/vEi9oFa45JjxEKYS7" target="_blank" class="px-4 py-2 bg-[var(--color-primary)] text-white font-semibold rounded-lg shadow-lg hover:bg-opacity-80 transition duration-300 hidden md:block">
+                Acessar Oferta (65% OFF)
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section (Destaque principal) -->
+    <section id="hero" class="bg-gray-800 text-white py-16 md:py-24 text-center border-b border-[var(--color-primary)]">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="text-[var(--color-primary)] uppercase font-semibold text-sm tracking-widest mb-3 block">MÉTODO COMPROVADO DE MARKETING E VENDAS</span>
+            <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+                Descubra por que sua narrativa NÃO CONVERSA com seu cliente<br> e PARE DE PERDER receita
+            </h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                Análise ultrarrápida do alinhamento da sua Proposta Única de Valor (PUV) com as dores reais do seu mercado,<br> com pontuação e plano de ajuste.
+            </p>
+
+            <!-- Oferta de Testemunhos (Amarelo Neon) -->
+            <div id="oferta" class="bg-[var(--color-primary)] p-6 md:p-8 rounded-xl shadow-2xl shadow-[var(--color-primary)]/40 transform hover:scale-[1.01] transition-transform duration-500">
+                <p class="text-sm font-bold uppercase text-white mb-2 tracking-widest">OPORTUNIDADE POR TEMPO LIMITADO</p>
+                <p class="text-3xl sm:text-4xl font-extrabold text-white mb-4">
+                    Combo PUV Score SITE + INSTAGRAM <br><br> <span class="bg-red-600 text-[var(--color-highlight)] px-2 py-1 rounded-md">65% OFF</span>
+                </p>
+                <p class="text-xl font-semibold mb-4 text-gray-200">De <s class="text-red-400">R$ 1.594,00</s> por apenas:</p>
+                <p class="text-5xl font-extrabold text-[var(--color-highlight)] mb-6">
+                    3x de R$ 185,67
+                </p>
+                <a href="https://forms.gle/vEi9oFa45JjxEKYS7" target="_blank" class="hero-cta-button inline-block px-10 py-4 text-xl font-bold rounded-xl bg-[var(--color-highlight)] text-gray-900 uppercase tracking-wider hover:bg-yellow-400">
+                    Clique aqui e solicite seu PUV Score
+                </a>
+                <p class="text-base font-bold mt-4 text-white">
+                    GARANTIA DE VELOCIDADE: Entrega em até 60 min ou não paga a 3ª parcela.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problema Identificado -->
+    <section id="problema" class="py-16 md:py-20 bg-[var(--color-bg-dark)]">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-4xl font-extrabold mb-4 text-white section-title">O Problema na Raiz da Receita Perdida</h3>
+            <p class="text-xl text-gray-400 mb-12">
+                Muitas empresas *acreditam* que sua comunicação funciona, mas a falta de alinhamento com as dores e desejos reais do cliente gera:
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-gray-900 rounded-xl shadow-lg border-t-4 border-red-600">
+                    <svg class="w-10 h-10 text-red-500 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <h4 class="text-xl font-semibold mb-2 text-white">Desconexão de Mensagem</h4>
+                    <p class="text-gray-400">O cliente não entende ou não se identifica com o que está sendo vendido.</p>
+                </div>
+                <div class="p-6 bg-gray-900 rounded-xl shadow-lg border-t-4 border-red-600">
+                    <svg class="w-10 h-10 text-red-500 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <h4 class="text-xl font-semibold mb-2 text-white">Baixa Conversão e Recorrência</h4>
+                    <p class="text-gray-400">Visitantes saem sem comprar; clientes não voltam, comprometendo o crescimento sustentável.</p>
+                </div>
+                <div class="p-6 bg-gray-900 rounded-xl shadow-lg border-t-4 border-red-600">
+                    <svg class="w-10 h-10 text-red-500 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V3m0 9v3m0 3.01h.01M12 21A9 9 0 1012 3a9 9 0 000 18z"></path></svg>
+                    <h4 class="text-xl font-semibold mb-2 text-white">Perda Imediata de Receita</h4>
+                    <p class="text-gray-400">Cada visita sem conversão é dinheiro deixado na mesa, impactando seu fluxo de caixa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Destaque e Garantia -->
+    <section id="diferenciais" class="py-16 md:py-20 bg-gray-900 border-t border-b border-[var(--color-primary)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-3xl font-extrabold text-center mb-12 text-white">Por que o PUV Score é Diferente?</h3>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <!-- Vantagem 1: Velocidade -->
+                <div class="p-6 bg-[var(--color-bg-dark)] rounded-xl shadow-2xl shadow-[var(--color-primary)]/20 border border-[var(--color-primary)]">
+                    <svg class="w-12 h-12 text-[var(--color-highlight)] mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <h4 class="text-2xl font-bold mb-1 text-white">Entrega em 60 Minutos</h4>
+                    <p class="text-gray-400 text-lg">Diagnóstico ultra-rápido (vs. dias de concorrentes).</p>
+                    <p class="mt-2 text-[var(--color-highlight)] font-extrabold">GARANTIA: Não paga a 3ª parcela se atrasarmos!</p>
+                </div>
+
+                <!-- Vantagem 2: Expertise -->
+                <div class="p-6 bg-[var(--color-bg-dark)] rounded-xl shadow-2xl shadow-[var(--color-primary)]/20 border border-[var(--color-primary)]">
+                    <svg class="w-12 h-12 text-[var(--color-highlight)] mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.275a1.2 1.2 0 010 1.707l-4.27 4.27a1.2 1.2 0 01-1.708 0l-.578-.578 2.515-2.515 1.54 1.54l-5.757 5.757a1 1 0 01-1.414 0l-2.515-2.515-4.27 4.27a1.2 1.2 0 01-1.707 0l-.708-.708a1.2 1.2 0 010-1.707l4.27-4.27a1.2 1.2 0 011.708 0l.578.578-2.515 2.515-1.54-1.54 5.757-5.757a1 1 0 011.414 0l2.515 2.515 4.27-4.27a1.2 1.2 0 011.707 0z"></path></svg>
+                    <h4 class="text-2xl font-bold mb-1 text-white">30 Anos de Experiência</h4>
+                    <p class="text-gray-400 text-lg">Algoritmo validado em cases internacionais, incluindo a Coca-Cola.</p>
+                    <p class="mt-2 text-white font-extrabold">Método exclusivo e comprovado no mercado.</p>
+                </div>
+
+                <!-- Vantagem 3: Flexibilidade -->
+                <div class="p-6 bg-[var(--color-bg-dark)] rounded-xl shadow-2xl shadow-[var(--color-primary)]/20 border border-[var(--color-primary)]">
+                    <svg class="w-12 h-12 text-[var(--color-highlight)] mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    <h4 class="text-2xl font-bold mb-1 text-white">Solução Modular & Acessível</h4>
+                    <p class="text-gray-400 text-lg">Análise por canal digital (Site, Instagram, etc.), ideal para PMEs.</p>
+                    <p class="mt-2 text-white font-extrabold">Flexibilidade total de execução (interna ou parceiros).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios Chave -->
+    <section id="beneficios" class="py-16 md:py-20 bg-[var(--color-bg-dark)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-extrabold text-center mb-12 text-white section-title">O que sua empresa ganha com o PUV Score?</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Benefício 1 -->
+                <div class="flex items-start p-4 bg-gray-900 rounded-lg shadow-md hover:shadow-xl transition duration-300 border-l-4 border-green-500">
+                    <svg class="w-8 h-8 text-green-500 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    <div>
+                        <h5 class="font-semibold text-lg text-white">Alinhamento Estratégico</h5>
+                        <p class="text-sm text-gray-400">Comunicação perfeitamente alinhada às dores reais do cliente.</p>
+                    </div>
+                </div>
+                <!-- Benefício 2 -->
+                <div class="flex items-start p-4 bg-gray-900 rounded-lg shadow-md hover:shadow-xl transition duration-300 border-l-4 border-green-500">
+                    <svg class="w-8 h-8 text-green-500 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    <div>
+                        <h5 class="font-semibold text-lg text-white">Aumento de Conversão</h5>
+                        <p class="text-sm text-gray-400">Potencial de conversão e retenção maximizado com ajustes cirúrgicos.</p>
+                    </div>
+                </div>
+                <!-- Benefício 3 -->
+                <div class="flex items-start p-4 bg-gray-900 rounded-lg shadow-md hover:shadow-xl transition duration-300 border-l-4 border-green-500">
+                    <svg class="w-8 h-8 text-green-500 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    <div>
+                        <h5 class="font-semibold text-lg text-white">Escalabilidade e Previsibilidade</h5>
+                        <p class="text-sm text-gray-400">Base sólida para crescimento sustentável e receita previsível.</p>
+                    </div>
+                </div>
+                <!-- Benefício 4 -->
+                <div class="flex items-start p-4 bg-gray-900 rounded-lg shadow-md hover:shadow-xl transition duration-300 border-l-4 border-green-500">
+                    <svg class="w-8 h-8 text-green-500 mr-3 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    <div>
+                        <h5 class="font-semibold text-lg text-white">Identificação de Perdas</h5>
+                        <p class="text-sm text-gray-400">Visualização imediata dos pontos fracos que comprometem sua receita.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jornada do Cliente: Teste Rápido (Lead Capture) -->
+    <section id="teste-rapido" class="py-16 md:py-20 bg-gray-800 border-t border-b border-gray-700">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl font-extrabold text-white mb-4">PRIMEIRO PASSO: Preencha o Formulário</h3>
+            <div class="text-xl text-gray-400 mb-8 max-w-2xl mx-auto text-left space-y-3">
+                <p><span class="font-extrabold text-white mr-2">1.</span> Inicie sua jornada para a Receita Recorrente.</p>
+                <p><span class="font-extrabold text-white mr-2">2.</span> Responda o formulário.</p>
+                <p><span class="font-extrabold text-white mr-2">3.</span> Receba uma previsualização e acesse o link de pagamento que enviaremos para seu email.</p>
+                <p><span class="font-extrabold text-white mr-2">4.</span> Você confirma o pedido e escolhe a forma de pagamento para receber a análise completa por email.</p>
+            </div>
+            <a href="https://forms.gle/vEi9oFa45JjxEKYS7" target="_blank" class="inline-block px-10 py-4 text-xl font-bold rounded-xl bg-[var(--color-highlight)] text-gray-900 shadow-lg hover:bg-yellow-400 transition duration-300">
+                Acessar Formulário &rarr;
+            </a>
+        </div>
+    </section>
+
+    <!-- Pricing Modular e Parceria -->
+    <section id="estrutura-comercial" class="py-16 md:py-20 bg-[var(--color-bg-dark)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h3 class="text-4xl font-extrabold text-center mb-12 text-white section-title">Estrutura de Preços e Flexibilidade de Execução</h3>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Card 1: Preço Base -->
+                <div class="p-8 bg-gray-900 rounded-xl shadow-xl border-t-4 border-[var(--color-primary)] flex flex-col">
+                    <h4 class="text-2xl font-bold text-white mb-3">PUV Score Individual (Por Canal)</h4>
+                    <p class="text-4xl font-extrabold mb-4 text-gray-400">A partir de</p>
+                    <p class="text-5xl font-extrabold text-white mb-6">3x R$ 199<span class="text-2xl font-normal text-gray-400">,00</span></p>
+                    <ul class="text-left space-y-3 mb-6 flex-grow text-gray-300">
+                        <li class="flex items-center"><svg class="w-5 h-5 text-[var(--color-primary)] mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zM8 12a2 2 0 114 0 2 2 0 01-4 0z"></path></svg> Análise de 1 canal digital (Site, Instagram, etc.)</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-[var(--color-primary)] mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zM8 12a2 2 0 114 0 2 2 0 01-4 0z"></path></svg> Pontuação de 0 a 20 e recomendações.</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-[var(--color-primary)] mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zM8 12a2 2 0 114 0 2 2 0 01-4 0z"></path></svg> Entrega garantida em 60 minutos.</li>
+                    </ul>
+                    <a href="#" class="mt-auto px-6 py-3 border-2 border-[var(--color-primary)] text-[var(--color-primary)] font-bold rounded-lg hover:bg-[var(--color-primary)] hover:text-white transition duration-300">
+                        Escolher Canal
+                    </a>
+                </div>
+
+                <!-- Card 2: Combo (Destaque) - Mantendo foco no CTA Neon -->
+                <div class="p-8 bg-gray-900 text-white rounded-xl shadow-2xl shadow-[var(--color-highlight)]/40 scale-[1.05] flex flex-col border-4 border-[var(--color-highlight)]">
+                    <span class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-[var(--color-highlight)] text-gray-900 font-bold text-sm px-4 py-1 rounded-full shadow-lg">MELHOR OFERTA!</span>
+                    <h4 class="text-2xl font-bold mb-3 text-white">Oferta Testemunho (Combo 65% OFF)</h4>
+                    <p class="text-xl font-bold mb-1 text-gray-300">Site + Instagram</p>
+                    <p class="text-4xl font-extrabold mb-1 text-gray-400">APENAS</p>
+                    <p class="text-5xl font-extrabold text-[var(--color-highlight)] mb-6">3x R$ 185<span class="text-2xl font-normal">,67</span></p>
+                    <ul class="text-left space-y-3 mb-6 flex-grow text-gray-300">
+                        <li class="flex items-center"><svg class="w-5 h-5 text-[var(--color-highlight)] mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zM8 12a2 2 0 114 0 2 2 0 01-4 0z"></path></svg> 2 Canais Analisados (Valor Total R$ 1.594,00)</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-[var(--color-highlight)] mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zM8 12a2 2 0 114 0 2 2 0 01-4 0z"></path></svg> Desconto de 65% OFF (R$ 557,00 Total).</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-[var(--color-highlight)] mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a8 8 0 100 16 8 8 0 000-16zM8 12a2 2 0 114 0 2 2 0 01-4 0z"></path></svg> Foco nos canais de maior impacto imediato.</li>
+                    </ul>
+                    <a href="#oferta" class="mt-auto px-6 py-3 border-2 border-[var(--color-highlight)] bg-[var(--color-highlight)] text-gray-900 font-bold rounded-lg hover:bg-yellow-400 hover:border-yellow-400 transition duration-300">
+                        EU QUERO O COMBO 65% OFF!
+                    </a>
+                </div>
+
+                <!-- Card 3: Execução e Parceria -->
+                <div class="p-8 bg-gray-900 rounded-xl shadow-xl border-t-4 border-[var(--color-primary)] flex flex-col">
+                    <h4 class="text-2xl font-bold text-white mb-3">Próximo Passo: Execução e Recorrência</h4>
+                    <p class="text-gray-400 mb-6 flex-grow">
+                        Após o diagnóstico PUV Score, sua empresa tem total liberdade.
+                    </p>
+                    <ul class="text-left space-y-3 mb-6 text-gray-300">
+                        <li class="flex items-center"><svg class="w-5 h-5 text-gray-500 mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M5 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2H5zM11 3a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2V5a2 2 0 00-2-2h-2zM5 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2H5zM11 11a2 2 0 00-2 2v2a2 2 0 002 2h2a2 2 0 002-2v-2a2 2 0 00-2-2h-2z"></path></svg> **Flexibilidade:** Execute com sua equipe interna.</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-gray-500 mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M9 12l2 2 4-4m5.618-4.275a1.2 1.2 0 010 1.707l-4.27 4.27a1.2 1.2 0 01-1.708 0L10 10.586l-2.707 2.707a1.2 1.2 0 01-1.708 0l-4.27-4.27a1.2 1.2 0 010-1.707l4.27-4.27a1.2 1.2 0 011.708 0L10 7.414l2.707-2.707a1.2 1.2 0 011.708 0l4.27 4.27z"></path></svg> **Upsell:** Contrate nosso Plano de Execução (Receita Recorrente).</li>
+                        <li class="flex items-center"><svg class="w-5 h-5 text-gray-500 mr-2" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18H4v-1a4 4 0 014-4h4a4 4 0 014 4v1z"></path></svg> **Parceria:** Agências, use o PUV Score como diagnóstico profissional para seus clientes!</li>
+                    </ul>
+                    <a href="#" class="mt-auto px-6 py-3 bg-[var(--color-primary)] text-white font-bold rounded-lg hover:bg-opacity-80 transition duration-300">
+                        Saiba Mais sobre a Parceria
+                    </a>
+                </div>
+            </div>
+
+            <!-- Canais a Lançar -->
+            <div class="mt-16 text-center p-6 bg-gray-900 rounded-xl shadow-inner border border-gray-700">
+                <p class="text-xl font-bold text-white mb-3">Próximos Lançamentos (Lista VIP)</p>
+                <p class="text-gray-400 mb-4">Entre na lista e seja notificado primeiro dos lançamentos dos canais **Facebook, YouTube e LinkedIn**!</p>
+                <!-- Link atualizado para ancorar na seção de formulário (id="teste-rapido") -->
+                <a href="#teste-rapido" class="inline-block text-[var(--color-highlight)] font-semibold hover:text-yellow-400 transition duration-300 underline">
+                    Quero entrar na Lista VIP &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 border-t border-[var(--color-primary)]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm">
+            <p>&copy; 2025 PUV Score. Todos os direitos reservados.</p>
+            <p class="mt-2 text-gray-500">Método de Análise de Narrativa e Receita Previsível. Desenvolvido com 30 anos de experiência em Marketing e Vendas.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
